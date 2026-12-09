@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Histórico financeiro | Fintech</title>
+  <meta name="description" content="Consulte suas entradas e saídas consolidadas com rastreabilidade contábil." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="min-h-screen lg:flex">
+
+    <!-- Menu lateral (desktop) / barra superior (mobile) -->
+    <aside class="border-b border-fin-line bg-fin-surface lg:sticky lg:top-0 lg:flex lg:h-screen lg:w-64 lg:shrink-0 lg:flex-col lg:border-b-0 lg:border-r">
+      <div class="flex items-center gap-3 px-4 py-4 lg:px-5 lg:py-6">
+        <span class="grid h-10 w-10 place-items-center rounded-xl bg-fin-brand text-white"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7a2 2 0 0 1 2-2h11v4"/><path d="M4 7v10a2 2 0 0 0 2 2h13a1 1 0 0 0 1-1V10a1 1 0 0 0-1-1H6a2 2 0 0 1-2-2z"/><circle cx="16" cy="14" r="1"/></svg></span>
+        <div class="leading-tight">
+          <p class="text-lg font-semibold">Fintech</p>
+          <p class="text-xs text-fin-muted">Gestão institucional</p>
+        </div>
+      </div>
+
+      <nav aria-label="Principal" class="flex gap-1 overflow-x-auto px-3 pb-3 lg:flex-1 lg:flex-col lg:overflow-visible lg:pb-0">
+        <a href="#" class="nav-link"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg> Visão geral</a>
+        <a href="#" class="nav-link" aria-current="page"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z"/><path d="M9 8h6M9 12h6M9 16h4"/></svg> Histórico financeiro</a>
+        <a href="#" class="nav-link lg:mt-auto"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg> Configurações</a>
+      </nav>
+
+      <div class="m-4 hidden rounded-xl border border-fin-line bg-fin-bg p-4 text-xs lg:block">
+        <p class="flex items-center justify-between text-fin-muted">Ambiente ativo <span class="h-2 w-2 rounded-full bg-fin-up"></span></p>
+        <p class="mt-1 text-sm font-medium">Produção • BRL</p>
+      </div>
+    </aside>
+
+    <!-- Conteúdo -->
+    <div class="min-w-0 flex-1">
+      <header class="flex items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+        <p class="text-sm text-fin-muted">Olá, <span class="font-medium text-fin-text">usuário</span></p>
+        <div class="flex items-center gap-3">
+          <button type="button" class="grid h-10 w-10 place-items-center rounded-xl border border-fin-line text-fin-muted hover:text-fin-text" aria-label="Ocultar saldo"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+          <div class="flex items-center gap-3">
+            <span class="grid h-10 w-10 place-items-center rounded-full bg-fin-raised text-fin-brand"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></span>
+            <div class="hidden leading-tight sm:block">
+              <p class="text-sm font-medium">Diretoria Financeira</p>
+              <p class="text-xs text-fin-up">Online</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="space-y-6 px-4 pb-10 sm:px-6 lg:px-8">
+
+        <!-- Título + exportar -->
+        <section class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <h1 class="text-2xl font-semibold sm:text-3xl">Histórico financeiro</h1>
+            <p class="mt-1 text-sm text-fin-muted">Consulte suas entradas e saídas consolidadas com rastreabilidade contábil.</p>
+          </div>
+          <a href="#" class="inline-flex h-11 items-center justify-center gap-2 rounded-xl bg-fin-brand px-5 text-sm font-semibold text-white hover:bg-fin-brandHover">
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4"/><path d="M5 19h14"/></svg> Exportar extrato em PDF
+          </a>
+        </section>
+
+        <!-- Filtros -->
+        <section class="card p-4 sm:p-6" aria-label="Filtros">
+          <form class="grid gap-4 sm:grid-cols-2 lg:grid-cols-[1fr_220px_220px_auto]">
+            <div class="sm:col-span-2 lg:col-span-1">
+              <label for="busca" class="label">Buscar transação</label>
+              <div class="relative">
+                <span class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-fin-muted"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span>
+                <input id="busca" type="text" placeholder="Digite descrição ou identificador..." class="field pl-9" />
+              </div>
+            </div>
+            <div>
+              <label for="categoria" class="label">Categoria</label>
+              <select id="categoria" class="field">
+                <option>Todas as categorias</option>
+                <option>Alimentação</option>
+                <option>Transporte</option>
+                <option>Lazer</option>
+                <option>Saúde</option>
+                <option>Outros</option>
+              </select>
+            </div>
+            <div>
+              <label for="periodo" class="label">Período</label>
+              <select id="periodo" class="field">
+                <option>Últimos 7 dias</option>
+                <option>Últimos 15 dias</option>
+                <option selected>Últimos 30 dias</option>
+              </select>
+            </div>
+            <button type="reset" class="mt-auto inline-flex h-11 items-center justify-center gap-2 rounded-xl border border-fin-line px-4 text-sm text-fin-muted hover:text-fin-text sm:col-span-2 lg:col-span-1" aria-label="Limpar filtros">
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14-4M4 4v4h4"/><path d="M4 13a8 8 0 0 0 14 4M20 20v-4h-4"/></svg> <span class="lg:sr-only">Limpar filtros</span>
+            </button>
+          </form>
+
+          <!-- Totais do período -->
+          <dl class="mt-5 grid gap-3 sm:grid-cols-3">
+            <div class="flex items-center gap-3 rounded-xl bg-fin-bg p-4">
+              <span class="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-fin-up/10 text-fin-up"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14m0 0-6-6m6 6 6-6"/></svg></span>
+              <div><dt class="text-xs text-fin-muted">Total de entradas do período</dt><dd class="text-lg font-semibold text-fin-up">R$ 5.200,00</dd></div>
+            </div>
+            <div class="flex items-center gap-3 rounded-xl bg-fin-bg p-4">
+              <span class="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-fin-down/10 text-fin-down"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m0 0-6 6m6-6 6 6"/></svg></span>
+              <div><dt class="text-xs text-fin-muted">Total de saídas do período</dt><dd class="text-lg font-semibold text-fin-down">R$ 350,00</dd></div>
+            </div>
+            <div class="flex items-center gap-3 rounded-xl bg-fin-bg p-4">
+              <span class="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-fin-brand/10 text-fin-brand"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10 12 4l9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/></svg></span>
+              <div><dt class="text-xs text-fin-muted">Resultado líquido</dt><dd class="text-lg font-semibold">+ R$ 4.850,00</dd></div>
+            </div>
+          </dl>
+        </section>
+
+        <!-- Lista de transações -->
+        <section class="card overflow-hidden" aria-label="Transações">
+          <div class="row-grid hidden border-b border-fin-line bg-fin-raised/40 px-6 py-3 text-xs font-medium text-fin-muted md:grid">
+            <span>Data</span><span>Descrição</span><span>Categoria</span><span>Tipo</span><span class="text-right">Valor</span>
+          </div>
+
+          <ul class="divide-y divide-fin-line">
+        <li class="row-grid px-4 py-4 hover:bg-fin-raised/50 md:px-6">
+          <div class="order-3 col-span-2 flex flex-wrap items-center gap-2 md:contents">
+            <time class="text-sm text-fin-muted md:order-1">24/10/2024</time>
+            <span class="badge badge-cat md:order-3 md:justify-self-start">Alimentação</span>
+            <span class="badge badge-out md:order-4 md:justify-self-start">Saída</span>
+          </div>
+          <p class="order-1 text-sm font-medium md:order-2">Supermercado Extra</p>
+          <p class="order-2 text-right text-sm font-semibold text-fin-down md:order-5">- R$ 142,50</p>
+        </li>
+        <li class="row-grid px-4 py-4 hover:bg-fin-raised/50 md:px-6">
+          <div class="order-3 col-span-2 flex flex-wrap items-center gap-2 md:contents">
+            <time class="text-sm text-fin-muted md:order-1">23/10/2024</time>
+            <span class="badge badge-cat md:order-3 md:justify-self-start">Transporte</span>
+            <span class="badge badge-out md:order-4 md:justify-self-start">Saída</span>
+          </div>
+          <p class="order-1 text-sm font-medium md:order-2">Bilhete Único Mensal</p>
+          <p class="order-2 text-right text-sm font-semibold text-fin-down md:order-5">- R$ 55,00</p>
+        </li>
+        <li class="row-grid px-4 py-4 hover:bg-fin-raised/50 md:px-6">
+          <div class="order-3 col-span-2 flex flex-wrap items-center gap-2 md:contents">
+            <time class="text-sm text-fin-muted md:order-1">22/10/2024</time>
+            <span class="badge badge-cat md:order-3 md:justify-self-start">Outros</span>
+            <span class="badge badge-in md:order-4 md:justify-self-start">Entrada</span>
+          </div>
+          <p class="order-1 text-sm font-medium md:order-2">Salário - Depósito em Conta</p>
+          <p class="order-2 text-right text-sm font-semibold text-fin-up md:order-5">+ R$ 5.200,00</p>
+        </li>
+        <li class="row-grid px-4 py-4 hover:bg-fin-raised/50 md:px-6">
+          <div class="order-3 col-span-2 flex flex-wrap items-center gap-2 md:contents">
+            <time class="text-sm text-fin-muted md:order-1">21/10/2024</time>
+            <span class="badge badge-cat md:order-3 md:justify-self-start">Saúde</span>
+            <span class="badge badge-out md:order-4 md:justify-self-start">Saída</span>
+          </div>
+          <p class="order-1 text-sm font-medium md:order-2">Consulta Odontológica</p>
+          <p class="order-2 text-right text-sm font-semibold text-fin-down md:order-5">- R$ 89,00</p>
+        </li>
+        <li class="row-grid px-4 py-4 hover:bg-fin-raised/50 md:px-6">
+          <div class="order-3 col-span-2 flex flex-wrap items-center gap-2 md:contents">
+            <time class="text-sm text-fin-muted md:order-1">20/10/2024</time>
+            <span class="badge badge-cat md:order-3 md:justify-self-start">Lazer</span>
+            <span class="badge badge-out md:order-4 md:justify-self-start">Saída</span>
+          </div>
+          <p class="order-1 text-sm font-medium md:order-2">Ingressos Cineclube</p>
+          <p class="order-2 text-right text-sm font-semibold text-fin-down md:order-5">- R$ 63,50</p>
+        </li>
+        <li class="row-grid px-4 py-4 hover:bg-fin-raised/50 md:px-6">
+          <div class="order-3 col-span-2 flex flex-wrap items-center gap-2 md:contents">
+            <time class="text-sm text-fin-muted md:order-1">18/10/2024</time>
+            <span class="badge badge-cat md:order-3 md:justify-self-start">Transporte</span>
+            <span class="badge badge-out md:order-4 md:justify-self-start">Saída</span>
+          </div>
+          <p class="order-1 text-sm font-medium md:order-2">Corrida de Aplicativo</p>
+          <p class="order-2 text-right text-sm font-semibold text-fin-down md:order-5">- R$ 28,40</p>
+        </li>
+        <li class="row-grid px-4 py-4 hover:bg-fin-raised/50 md:px-6">
+          <div class="order-3 col-span-2 flex flex-wrap items-center gap-2 md:contents">
+            <time class="text-sm text-fin-muted md:order-1">15/10/2024</time>
+            <span class="badge badge-cat md:order-3 md:justify-self-start">Outros</span>
+            <span class="badge badge-out md:order-4 md:justify-self-start">Saída</span>
+          </div>
+          <p class="order-1 text-sm font-medium md:order-2">Livraria Leitura</p>
+          <p class="order-2 text-right text-sm font-semibold text-fin-down md:order-5">- R$ 45,00</p>
+        </li>
+          </ul>
+
+          <div class="flex flex-col items-center justify-between gap-4 border-t border-fin-line px-4 py-4 text-sm text-fin-muted sm:flex-row md:px-6">
+            <p>Exibindo <strong class="text-fin-text">1-7</strong> de <strong class="text-fin-text">28</strong> movimentações</p>
+            <nav aria-label="Paginação" class="flex items-center gap-1">
+              <a href="#" class="inline-flex h-9 items-center gap-1 rounded-lg px-3 hover:text-fin-text"><svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg> Anterior</a>
+              <a href="#" aria-current="page" class="grid h-9 w-9 place-items-center rounded-lg bg-fin-brand font-semibold text-white">1</a>
+              <a href="#" class="grid h-9 w-9 place-items-center rounded-lg hover:bg-fin-raised hover:text-fin-text">2</a>
+              <a href="#" class="grid h-9 w-9 place-items-center rounded-lg hover:bg-fin-raised hover:text-fin-text">3</a>
+              <a href="#" class="grid h-9 w-9 place-items-center rounded-lg hover:bg-fin-raised hover:text-fin-text">4</a>
+              <a href="#" class="inline-flex h-9 items-center gap-1 rounded-lg px-3 hover:text-fin-text">Próxima <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></a>
+            </nav>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

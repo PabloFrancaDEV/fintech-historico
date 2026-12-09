@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Estilos próprios do projeto Fintech */
+@layer base {
+  html { color-scheme: dark; }
+  body { @apply bg-fin-bg text-fin-text font-sans antialiased; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-fin-brand; }
+}
+
+@layer components {
+  .card { @apply rounded-2xl border border-fin-line bg-fin-surface; }
+  .label { @apply mb-1.5 block text-xs font-medium text-fin-muted; }
+  .field { @apply h-11 w-full rounded-xl border border-fin-line bg-fin-bg px-3 text-sm text-fin-text placeholder:text-fin-muted; }
+  .badge { @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium; }
+  .badge-out { @apply bg-fin-down/10 text-fin-down; }
+  .badge-in { @apply bg-fin-up/10 text-fin-up; }
+  .badge-cat { @apply bg-fin-raised text-fin-muted; }
+  .nav-link { @apply flex items-center gap-3 whitespace-nowrap rounded-xl px-3 py-2.5 text-sm text-fin-muted hover:bg-fin-raised hover:text-fin-text; }
+  .nav-link[aria-current="page"] { @apply bg-fin-raised text-fin-text; }
+  .row-grid { @apply grid grid-cols-[1fr_auto] items-center gap-x-4 gap-y-2 md:grid-cols-[100px_1fr_130px_90px_130px]; }
+}

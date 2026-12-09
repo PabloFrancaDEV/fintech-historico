@@ -1,0 +1,12 @@
+{
+  "name": "fintech-historico",
+  "version": "1.0.0",
+  "description": "Tela Histórico Financeiro - Projeto Fintech (HTML + CSS + Tailwind)",
+  "scripts": {
+    "build": "tailwindcss -i ./src/input.css -o ./css/style.css --minify",
+    "watch": "tailwindcss -i ./src/input.css -o ./css/style.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
